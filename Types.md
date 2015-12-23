@@ -17,7 +17,7 @@ Opaque binary blobs.
 
 ## DateTime
 
-Date and time type which serializes to the ISO 8601 format.
+Date and time type which serializes to the ISO 8601 format. A strict subset of ISO 8601 is used which always includes a time component and is always in UTC (i.e. "Zulu") time.
 
 * Syntax: any valid [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time. 
 * Lists allowed: yes
