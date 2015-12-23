@@ -5,6 +5,7 @@ Boulangerie supports a limited set of types for the purposes of automating and s
 A simple boolean toggle type.
 
 * Syntax: `true`, `false`
+* Lists allowed: yes
 * Notes: recommend `false` confer lower authority, e.g. use `thing-allowed` caveats which confer positive authority as opposed to `thing-denied`
 
 ## Binary
@@ -12,18 +13,21 @@ A simple boolean toggle type.
 Opaque binary blobs.
 
 * Syntax: any sequence of bytes
+* Lists allowed: no
 
 ## DateTime
 
 Date and time type which serializes to the ISO 8601 format.
 
 * Allowed values: any valid [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time. 
+* Lists allowed: yes
 
 ## Decimal (Provisional)
 
 Integers serialized in decimal (i.e. base 10) format as ASCII digits.
 
 * Syntax: `[0-9]+`
+* Lists allowed: yes
 * Notes: platforms should automatically convert this to a native integer type
 * TBD: supported ranges, signed/negative values
 
@@ -39,6 +43,7 @@ Constrained strings which cover a wide range of commonly used identifiers and fo
   * Base32: `mjqxgzjtgi`
   * Base58: `3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy`
   * Base64url: `YmFzZTY0dXJsMDAwXx_32-ab`
+* Lists allowed: yes
 * TBD: additional allowed characters (e.g. `.`)
 
 ## Lists (Provisional)
