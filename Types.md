@@ -6,7 +6,7 @@ A simple boolean toggle type.
 
 * Syntax: `true`, `false`
 * Lists allowed: yes
-* Notes: recommend `false` confer lower authority, e.g. use `thing-allowed` caveats which confer positive authority as opposed to `thing-denied`
+* Notes: recommend `false` confer lower authority, e.g. use `thing-allowed true` caveats which confer positive authority as opposed to `thing-denied false`
 
 ## Binary
 
