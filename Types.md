@@ -32,7 +32,7 @@ Integers serialized in decimal (i.e. base 10) format as ASCII digits.
 Constrained strings which cover a wide range of commonly used identifiers and formats.
 
 * Syntax: `[0-9a-zA-Z\-_]+` (effectively `\w` with the addition of `-`). This supports the following formats:
-  * Simple labels: `foobar`, `foo-bar-baz`
+  * Simple labels: `foobar`, `foo-bar-baz`, `foo_bar_baz`
   * UUIDs: `aad7d05a-8699-49d8-9dd2-79f3bf2f7d58`
   * Decimals: `42`
   * Hexadecimals: `BADA55`
