@@ -51,7 +51,7 @@ Constrained strings which cover a wide range of commonly used identifiers and fo
 The location of a resource expressed in [URI Generic syntax (RFC 3986)](https://www.rfc-editor.org/rfc/rfc3986.txt).
 
 * Syntax: Any valid URI as expressed in RFC 3986 generic syntax
-* Lists allowed: no
+* Lists allowed: no(?)
 
 ## Lists (Provisional)
 
