@@ -19,6 +19,28 @@ Date and time type which serializes to the ISO 8601 format.
 
 * Allowed values: any valid [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time. 
 
+## Decimal (Provisional)
+
+Integers serialized in decimal (i.e. base 10) format as ASCII digits.
+
+* Syntax: `[0-9]+`
+* Notes: platforms should automatically convert this to a native integer type
+* TBD: supported ranges, signed/negative values
+
+## Labels (Provisional)
+
+Constrained strings which cover a wide range of commonly used identifiers and formats.
+
+* Syntax: `[0-9a-zA-Z\-_]+` (effectively `\w` with the addition of `-). This supports the following formats:
+  * Simple labels: `foobar`, `foo-bar-baz`
+  * UUIDs: `aad7d05a-8699-49d8-9dd2-79f3bf2f7d58`
+  * Decimals: `42`
+  * Hexadecimals: `BADA55`
+  * Base32: `mjqxgzjtgi`
+  * Base58: `3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy`
+  * Base64url: `YmFzZTY0dXJsMDAwXx_32-ab`
+* TBD: additional allowed characters (e.g. `.`)
+
 ## Lists (Provisional)
 
 Collections of other types. Lists are only supported for a constrained subset of types. Lists cannot contain other lists.
