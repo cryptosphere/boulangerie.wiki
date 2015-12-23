@@ -23,5 +23,6 @@ Date and time type which serializes to the ISO 8601 format.
 
 Collections of other types. Lists are only supported for a constrained subset of types. Lists cannot contain other lists.
 
-* Syntax: `<expr1>` `,` `<expr2>` `,` ... `<exprN>`
+* Syntax: `<expr1>` `,` `<expr2>` `,` ... `<exprN>` (comma delimited)
+* Notes: an empty list is represented as an empty string
 
