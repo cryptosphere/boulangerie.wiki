@@ -59,4 +59,4 @@ Collections of other types. Lists are only supported for a constrained subset of
 
 * Syntax: `<expr1>` `,` `<expr2>` `,` ... `<exprN>` (comma delimited)
 * Notes: an empty list is represented as an empty string
-
+* Lists allowed: no
