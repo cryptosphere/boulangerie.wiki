@@ -19,7 +19,7 @@ Opaque binary blobs.
 
 Date and time type which serializes to the ISO 8601 format.
 
-* Allowed values: any valid [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time. 
+* Syntax: any valid [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time. 
 * Lists allowed: yes
 
 ## Decimal (Provisional)
@@ -45,6 +45,13 @@ Constrained strings which cover a wide range of commonly used identifiers and fo
   * Base64url: `YmFzZTY0dXJsMDAwXx_32-ab`
 * Lists allowed: yes
 * TBD: additional allowed characters (e.g. `.`)
+
+## URIs (Provisional)
+
+The location of a resource expressed in [URI Generic syntax (RFC 3986)](https://www.rfc-editor.org/rfc/rfc3986.txt).
+
+* Syntax: Any valid URI as expressed in RFC 3986 generic syntax
+* Lists allowed: no
 
 ## Lists (Provisional)
 
