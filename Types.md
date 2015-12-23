@@ -31,7 +31,7 @@ Integers serialized in decimal (i.e. base 10) format as ASCII digits.
 * Notes: platforms should automatically convert this to a native integer type
 * TBD: supported ranges, signed/negative values
 
-## Labels (Provisional)
+## Label (Provisional)
 
 Constrained strings which cover a wide range of commonly used identifiers and formats.
 
@@ -46,14 +46,14 @@ Constrained strings which cover a wide range of commonly used identifiers and fo
 * Lists allowed: yes
 * TBD: additional allowed characters (e.g. `.` which would allow domain names)
 
-## URIs (Provisional)
+## URI (Provisional)
 
 The location of a resource expressed in [URI Generic syntax (RFC 3986)](https://www.rfc-editor.org/rfc/rfc3986.txt).
 
 * Syntax: Any valid URI as expressed in RFC 3986 generic syntax
 * Lists allowed: no(?)
 
-## Lists (Provisional)
+## List (Provisional)
 
 Collections of other types. Lists are only supported for a constrained subset of types as noted in the "Lists allowed" remark on the other types. All members of a list must be the same type. Lists cannot contain other lists.
 
