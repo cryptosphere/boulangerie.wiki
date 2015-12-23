@@ -57,6 +57,6 @@ The location of a resource expressed in [URI Generic syntax (RFC 3986)](https://
 
 Collections of other types. Lists are only supported for a constrained subset of types as noted in the "Lists allowed" remark on the other types. All members of a list must be the same type. Lists cannot contain other lists.
 
-* Syntax: `<expr1>` `,` `<expr2>` `,` ... `<exprN>` (comma delimited)
+* Syntax: `<expr1>` ` ` `<expr2>` ` ` ... `<exprN>` (space delimited i.e. ASCII 32)
 * Notes: an empty list is represented as an empty string
 * Lists allowed: no
