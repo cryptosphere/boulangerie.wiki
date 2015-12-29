@@ -45,7 +45,6 @@ Constrained strings which cover a wide range of commonly used identifiers and fo
   * Base58: `3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy`
   * Base64url: `YmFzZTY0dXJsMDAwXx_32-ab`
 * Lists allowed: yes
-* TBD: additional allowed characters (e.g. `.` which would allow domain names)
 
 ## URI (Provisional)
 
