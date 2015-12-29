@@ -38,7 +38,7 @@ Constrained strings which cover a wide range of commonly used identifiers and fo
 * Syntax: `[0-9a-zA-Z\.\-_]+` (effectively `\w` with the addition of `.` and `-`). This supports the following formats:
   * Simple labels: `foobar`, `foo-bar-baz`, `foo_bar_baz`
   * UUIDs: `aad7d05a-8699-49d8-9dd2-79f3bf2f7d58`
-  * Domains: `github.com`
+  * Domains: `macaroons.io`, `github.com`
   * Decimals: `42`
   * Hexadecimals: `BADA55`
   * Base32: `mjqxgzjtgi`
