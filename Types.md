@@ -1,5 +1,12 @@
 Boulangerie supports a limited set of types for the purposes of automating and standardizing the serialized representations of caveat predicates.
 
+## Binary
+
+Opaque binary blobs.
+
+* Syntax: any sequence of bytes
+* Lists allowed: no
+
 ## Boolean
 
 A simple boolean toggle type.
@@ -7,13 +14,6 @@ A simple boolean toggle type.
 * Syntax: `true`, `false`
 * Lists allowed: yes
 * Notes: recommend `false` confer lower authority, e.g. use `thing-allowed true` caveats which confer positive authority as opposed to `thing-denied false`
-
-## Binary
-
-Opaque binary blobs.
-
-* Syntax: any sequence of bytes
-* Lists allowed: no
 
 ## DateTime
 
