@@ -29,7 +29,7 @@ Integers serialized in decimal (i.e. base 10) format as ASCII digits.
 * Syntax: `-?[0-9]+`
 * Lists allowed: yes
 * Notes: platforms should automatically convert this to a native integer type
-* TBD: supported ranges, signed/negative values
+* TBD: supported ranges (64-bit?)
 
 ## Label (Provisional)
 
