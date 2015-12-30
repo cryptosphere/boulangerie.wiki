@@ -22,11 +22,11 @@ Date and time type which serializes to the ISO 8601 format. A strict subset of I
 * Syntax: any valid [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date/time. 
 * Lists allowed: yes
 
-## Decimal (Provisional)
+## Decimal
 
 Integers serialized in decimal (i.e. base 10) format as ASCII digits.
 
-* Syntax: `[0-9]+`
+* Syntax: `-?[0-9]+`
 * Lists allowed: yes
 * Notes: platforms should automatically convert this to a native integer type
 * TBD: supported ranges, signed/negative values
